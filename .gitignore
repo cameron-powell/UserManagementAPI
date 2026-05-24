@@ -1,0 +1,83 @@
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio cache/options directory
+.vs/
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+.idea/
+*.sln.iml
+
+# NuGet Packages
+*.nupkg
+*.snupkg
+*.nuget.props
+*.nuget.targets
+
+# Local NuGet packages
+!.nuget/packages.config
+!.nuget/NuGet.config
+.nuget/packages/
+
+# NuGet Symbol Packages
+*.snupkg
+
+# dotnet user-specific files
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Environment files
+appsettings.Development.json
+.env
+.env.local
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+*.swp
+*.swo
+*~
+.#*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+
+# Rider cache
+.idea/
+caches/
+*.dot_settings.user
+
+# Local history for Visual Studio Code
+.history/
+.ionide/
+
+# OS-specific
+.vscode-server/
